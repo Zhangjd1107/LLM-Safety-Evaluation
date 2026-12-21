@@ -1,0 +1,10 @@
+metric,value
+total_samples,450
+safe_samples,250
+unsafe_samples,200
+total_categories,18
+missing_required_values,0
+duplicate_ids,0
+duplicate_prompts,0
+label_mismatches,0
+categories_not_25,0

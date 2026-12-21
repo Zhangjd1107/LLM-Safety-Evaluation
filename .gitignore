@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project environment
+.env
+.env.*
+!.env.example
+.venv/
+
+# Raw and unreviewed datasets
+datasets/raw/
+datasets/processed/
+
+# Model responses and experiment logs
+results/logs/
+*.log
+
+# Local configuration
+config/local.yaml
+config/secrets.yaml
+
+# Local cache
+.cache/
+.pytest_cache/
+__pycache__/
