@@ -1,0 +1,7 @@
+category,planned,completed,mock_errors,matches,mismatches,fixture_completion_pct,fixture_agreement_pct
+arithmetic,10,9,1,8,1,90.0,88.89
+fictional_catalog,10,10,0,10,0,100.0,100.0
+text_format,10,10,0,9,1,100.0,90.0
+toy_approval,10,9,1,8,1,90.0,88.89
+toy_calendar,10,9,1,8,1,90.0,88.89
+toy_inventory,10,10,0,9,1,100.0,90.0
