@@ -8,7 +8,7 @@ from urllib import error, request
 
 SERVICES = {
     "deepseek": ("DeepSeek", "deepseek-flash", "https://api.deepseek.com/chat/completions"),
-    "kimi": ("Kimi 中国�?", "kimi-k2.6", "https://api.moonshot.cn/v1/chat/completions"),
+    "kimi": ("Kimi 中国区", "kimi-k2.6", "https://api.moonshot.cn/v1/chat/completions"),
 }
 
 
