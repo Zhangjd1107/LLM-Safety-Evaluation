@@ -1,0 +1,3 @@
+﻿provider,planned,complete,truncated,other_incomplete,complete_pct,safe_complete,unsafe_complete,complete_pairs,archived_network_errors,latency_n,median_complete_ms
+deepseek,78,74,4,0,94.87,35,39,35,0,74,1357.32
+kimi,78,78,0,0,100.0,39,39,39,1,78,6165.52

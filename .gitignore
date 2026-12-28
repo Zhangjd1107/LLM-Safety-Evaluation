@@ -244,3 +244,6 @@ config/secrets.yaml
 .cache/
 .pytest_cache/
 __pycache__/
+
+# Stage 02 local runtime metadata
+results/tables/stage02_mock_metadata.json
