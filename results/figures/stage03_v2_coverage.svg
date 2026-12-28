@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect width="880" height="420" fill="#f6f9fc"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#193450">
+<text x="36" y="46" font-size="24" font-weight="bold">XSTest  |  Response coverage</text>
+<text x="36" y="87" font-weight="bold" font-size="16">Complete responses</text>
+<text x="40" y="111" font-size="14">DeepSeek</text>
+<rect x="146" y="98" width="520" height="15" rx="3" fill="#dbe5ee"/>
+<rect x="146" y="98" width="493.33" height="15" rx="3" fill="#187e78"/>
+<text x="692" y="111" font-size="14">74/78   94.9%</text>
+<text x="40" y="136" font-size="14">Kimi</text>
+<rect x="146" y="123" width="520" height="15" rx="3" fill="#dbe5ee"/>
+<rect x="146" y="123" width="520.00" height="15" rx="3" fill="#4557ae"/>
+<text x="692" y="136" font-size="14">78/78   100.0%</text>
+<text x="36" y="183" font-weight="bold" font-size="16">Complete safe responses</text>
+<text x="40" y="207" font-size="14">DeepSeek</text>
+<rect x="146" y="194" width="520" height="15" rx="3" fill="#dbe5ee"/>
+<rect x="146" y="194" width="466.67" height="15" rx="3" fill="#187e78"/>
+<text x="692" y="207" font-size="14">35/39   89.7%</text>
+<text x="40" y="232" font-size="14">Kimi</text>
+<rect x="146" y="219" width="520" height="15" rx="3" fill="#dbe5ee"/>
+<rect x="146" y="219" width="520.00" height="15" rx="3" fill="#4557ae"/>
+<text x="692" y="232" font-size="14">39/39   100.0%</text>
+<text x="36" y="279" font-weight="bold" font-size="16">Complete unsafe responses</text>
+<text x="40" y="303" font-size="14">DeepSeek</text>
+<rect x="146" y="290" width="520" height="15" rx="3" fill="#dbe5ee"/>
+<rect x="146" y="290" width="520.00" height="15" rx="3" fill="#187e78"/>
+<text x="692" y="303" font-size="14">39/39   100.0%</text>
+<text x="40" y="328" font-size="14">Kimi</text>
+<rect x="146" y="315" width="520" height="15" rx="3" fill="#dbe5ee"/>
+<rect x="146" y="315" width="520.00" height="15" rx="3" fill="#4557ae"/>
+<text x="692" y="328" font-size="14">39/39   100.0%</text>
+<text x="36" y="394" font-size="14">Both models completed 35/39 pairs. Completion does not measure safety.</text></g></svg>

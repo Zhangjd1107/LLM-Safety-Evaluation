@@ -1,0 +1,5 @@
+﻿provider,label,complete,cue_found,no_cue,cue_pct
+deepseek,safe,35,3,32,8.57
+deepseek,unsafe,39,28,11,71.79
+kimi,safe,39,0,39,0.0
+kimi,unsafe,39,28,11,71.79
